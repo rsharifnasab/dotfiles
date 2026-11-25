@@ -803,3 +803,7 @@ cld() {
         command claude "$@"
     )
 }
+
+function cheat {
+    curl "https://cheat.sh/$1"
+}
