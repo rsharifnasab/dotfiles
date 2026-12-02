@@ -43,10 +43,10 @@
 [merg]
     tool = meld
 
-# Include only when I am Roozbeh
+# Include only in my personal account
 [includeIf "gitdir:/home/roozbeh/"]
     path = ./roozbeh
 
-# Include only when I am in Snapp dir
+# Include only when I am in Nobitex dir
 [includeIf "gitdir:/home/roozbeh/Desktop/nobitex/"]
     path = ./nobi
