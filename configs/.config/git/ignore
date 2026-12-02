@@ -44,3 +44,5 @@ GEMINI.md
 
 .agents
 skills-lock.json
+
+Cargo.lock
